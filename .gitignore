@@ -1,0 +1,7 @@
+*.exe
+*.out
+a.out
+input.txt
+output.txt
+.vscode/
+.cph/
